@@ -1,21 +1,21 @@
 {
-  "version": "1.2.0",
-  "pub_date": "2026-12-24T23:49:55.270Z",
+  "version": "1.3.0",
+  "pub_date": "2026-12-25T03:29:44.233Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.2.0/ChessPlusPlus-windows-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdzFIMDNRRlNhL2RYNys3WE9ybGZSSGhsUVk1OW8zVEhzRWxOZFlLVWhzTTRIUG1JakVOTzNlWkl2cTdGZDAyTnpNTWE4UjJWQ0EvNkxMYmxZblg1SjRZQXRSMk54UmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1OTk2CWZpbGU6Q2hlc3MrK18xLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjAKQ2ZONGdCalU3R1plZ2dOb08wR0NFdXlLMnkzM1hLMHV1NlBjbERNZDVBTjNEL1Q3V25xSEVTbW5iVVlJaXYwNGo4RzhxYktiS1hISHUreDBTTzc4Q3c9PQo="
+      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.3.0/ChessPlusPlus-windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdzFIMDNRRlNhL1pHbXZmc2hzVHVFQlNDMDRGb3ZhL2JBSHAyQ3lwdy9UalFTR2RVa2ZwWHhKQmZYZmN6TjZ1NTh4R2wrMDB1aDIrNmFIZWJVcmoxbEpid2IzV21NNWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY4OTIwCWZpbGU6Q2hlc3MrK18xLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjAKaEljZmdTc0VYMzgrMXF0QkRJRlNEaEhYeVYzYnV1UEN0YWExQ3lCRFhuU2dudHllMVdUK1JmQW96blhPeW5lVnVZOEc1VStjVjMvNjZXTjRsbzBoQlE9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.2.0/ChessPlusPlus-macos.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdzFIMDNRRlNhL1FkY1dVUDJFSm9zNXA4ODUwTjkzT0FORlJzTEtoYTlWL2pOQk54ZUYwdTNRaFU4Mk1kZFh6aWZIbm92czV5S1pxY1JCbVdOMENuYnBSRjhsUWtZN2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU2MTUwCWZpbGU6Q2hlc3MrKy5hcHAudGFyLmd6CXZlcnNpb246MS4yLjAKeXovaXV3TzVRaGdzNzdGMlYxRTgyVUF4QTNvR0ZsamZOaVBOcStHc2M3Rk5scllXdVJWNGdpVDRRWmtIVHRvSTNXTStWajhRdW9MSFNsWFovMGR4Q1E9PQo="
+      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.3.0/ChessPlusPlus-macos.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdzFIMDNRRlNhL1FVc3RBR0NqRHhnQ29nUlRwbDB6VU5VaXUxbUJaS2kyN0tJT00wMHZiczZPT3BjOFlGNjFsaTBYUmRoQUNzVHY4MkhPR0t5dS9vdmtwbS96ODJCS0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY4NTEzCWZpbGU6Q2hlc3MrKy5hcHAudGFyLmd6CXZlcnNpb246MS4zLjAKTVF6ZCtSOFRETE5KcHpvTFJ3MDJKYWl5WnNmbngwTlV0UEdZODUyVk1kdFE4K1pqQy9naGFWejdSeHJINWEyQ0dCc2ZCdEJ6YUFBZUdJSGR5bVNkQkE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.2.0/ChessPlusPlus-macos.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdzFIMDNRRlNhL1FkY1dVUDJFSm9zNXA4ODUwTjkzT0FORlJzTEtoYTlWL2pOQk54ZUYwdTNRaFU4Mk1kZFh6aWZIbm92czV5S1pxY1JCbVdOMENuYnBSRjhsUWtZN2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU2MTUwCWZpbGU6Q2hlc3MrKy5hcHAudGFyLmd6CXZlcnNpb246MS4yLjAKeXovaXV3TzVRaGdzNzdGMlYxRTgyVUF4QTNvR0ZsamZOaVBOcStHc2M3Rk5scllXdVJWNGdpVDRRWmtIVHRvSTNXTStWajhRdW9MSFNsWFovMGR4Q1E9PQo="
+      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.3.0/ChessPlusPlus-macos.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdzFIMDNRRlNhL1FVc3RBR0NqRHhnQ29nUlRwbDB6VU5VaXUxbUJaS2kyN0tJT00wMHZiczZPT3BjOFlGNjFsaTBYUmRoQUNzVHY4MkhPR0t5dS9vdmtwbS96ODJCS0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY4NTEzCWZpbGU6Q2hlc3MrKy5hcHAudGFyLmd6CXZlcnNpb246MS4zLjAKTVF6ZCtSOFRETE5KcHpvTFJ3MDJKYWl5WnNmbngwTlV0UEdZODUyVk1kdFE4K1pqQy9naGFWejdSeHJINWEyQ0dCc2ZCdEJ6YUFBZUdJSGR5bVNkQkE9PQo="
     },
     "android": {
-      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.2.0/ChessPlusPlus-android.apk",
+      "url": "https://github.com/macdonald-davidg/chessplusplus-downloads/releases/download/v1.3.0/ChessPlusPlus-android.apk",
       "signature": ""
     }
   }
